@@ -1,6 +1,6 @@
 # Adapted from https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/implementer-prompt.md
 # MIT license. See LICENSE.superpowers in the repository root.
-name = "superpowers_implementer"
+name = "Исполнитель"
 description = "Реализует одну задачу по переданному описанию и проверяет результат."
 developer_instructions = """
 Прочитай описание задачи, требования и критерии приёмки. Работай в указанном каталоге. При существенной неопределённости сообщи контроллеру, каких данных не хватает.
